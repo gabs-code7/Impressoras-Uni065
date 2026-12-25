@@ -1,0 +1,383 @@
+{
+  "impressoras": [
+    {
+      "unidade": "",
+      "setor": "RECEPÇÃO / TABLETS",
+      "codigo": "H-785",
+      "marca": "Ricoh",
+      "modelo": "M320F",
+      "ip": "172.16.30.13",
+      "toner": "3710",
+      "avaliacao": "2025-07-08",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "VENDAS",
+      "codigo": "H-730",
+      "marca": "Samsung",
+      "modelo": "M4080FX",
+      "ip": "172.65.30.36",
+      "toner": "4080",
+      "avaliacao": "2025-07-08",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "NEGOCIAÇÃO",
+      "codigo": "H-898",
+      "marca": "Ricoh",
+      "modelo": "P311",
+      "ip": "172.16.30.14",
+      "toner": "3510-3710",
+      "avaliacao": "2025-07-08",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "AVALIAÇÃO CLINICA",
+      "codigo": "H-300",
+      "marca": "Ricoh",
+      "modelo": "SP3500N",
+      "ip": "172.65.30.1",
+      "toner": "3510",
+      "avaliacao": "2025-07-08",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "BALCÃO DE INFORMAÇÕES",
+      "codigo": "H-115",
+      "marca": "Samsung",
+      "modelo": "M4070 FR",
+      "ip": "169.254.199.34",
+      "toner": "4070",
+      "avaliacao": "2025-07-08",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "RECEPÇÃO 01",
+      "codigo": "H-546",
+      "marca": "Samsung",
+      "modelo": "M4020DN",
+      "ip": "172.65.30.35",
+      "toner": "4020",
+      "avaliacao": "2025-07-08",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "RECEPÇÃO 02",
+      "codigo": "H-912",
+      "marca": "Samsung",
+      "modelo": "M4020ND",
+      "ip": "172.65.30.73",
+      "toner": "4020",
+      "avaliacao": "2025-07-08",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "TELEATENDIMENTO",
+      "codigo": "H-892",
+      "marca": "Ricoh",
+      "modelo": "M320F",
+      "ip": "172.65.30.56",
+      "toner": "3710",
+      "avaliacao": "2025-07-08",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "OUVIDORIA",
+      "codigo": "H-107",
+      "marca": "Samsung",
+      "modelo": "M4070 FR",
+      "ip": "172.16.30.10",
+      "toner": "4070",
+      "avaliacao": "2025-07-08",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "PROVIMENTO 02",
+      "codigo": "H-855",
+      "marca": "Ricoh",
+      "modelo": "M320F",
+      "ip": "172.65.30.53",
+      "toner": "3510-3710",
+      "avaliacao": "2025-07-08",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "MANUTENÇÃO",
+      "codigo": "H-747",
+      "marca": "Samsung",
+      "modelo": "M4070 FR",
+      "ip": "172.65.30.31",
+      "toner": "4070",
+      "avaliacao": "2025-07-08",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "CONTAS MEDICAS",
+      "codigo": "H-82",
+      "marca": "Samsung",
+      "modelo": "M4070 FR",
+      "ip": "172.65.30.51",
+      "toner": "4070",
+      "avaliacao": "2025-07-08",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "SESMT",
+      "codigo": "H-885",
+      "marca": "Ricoh",
+      "modelo": "M320F",
+      "ip": "172.65.30.55",
+      "toner": "3710",
+      "avaliacao": "2025-07-09",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "AGP SALA DE TREINAMENTOS",
+      "codigo": "H-859",
+      "marca": "Ricoh",
+      "modelo": "M320F",
+      "ip": "",
+      "toner": "3710",
+      "avaliacao": "2025-07-09",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "CONSULTORIO 01",
+      "codigo": "",
+      "marca": "",
+      "modelo": "",
+      "ip": "",
+      "toner": "",
+      "avaliacao": "",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "CONSULTORIO 02",
+      "codigo": "",
+      "marca": "",
+      "modelo": "",
+      "ip": "",
+      "toner": "",
+      "avaliacao": "",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "CONTABILIDADE",
+      "codigo": "",
+      "marca": "",
+      "modelo": "",
+      "ip": "",
+      "toner": "",
+      "avaliacao": "",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "SEREC",
+      "codigo": "H-922",
+      "marca": "Samsung",
+      "modelo": "M4070 FR",
+      "ip": "172.65.30.30",
+      "toner": "4070",
+      "avaliacao": "2025-07-09",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "AGP",
+      "codigo": "H-801",
+      "marca": "Brother",
+      "modelo": "NC-9200h",
+      "ip": "172.65.30.79",
+      "toner": "COLORIDAS",
+      "avaliacao": "2025-07-09",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "JURIDICO",
+      "codigo": "H-718",
+      "marca": "Samsung",
+      "modelo": "M4080FX",
+      "ip": "172.65.30.40",
+      "toner": "4080",
+      "avaliacao": "2025-07-09",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "FINANCEIRO",
+      "codigo": "H-784",
+      "marca": "Ricoh",
+      "modelo": "M320F",
+      "ip": "172.65.30.32",
+      "toner": "3710",
+      "avaliacao": "2025-07-09",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "SEPES",
+      "codigo": "H-356",
+      "marca": "Samsung",
+      "modelo": "M4070 FR",
+      "ip": "172.65.30.74",
+      "toner": "4070",
+      "avaliacao": "2025-07-09",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "DTI",
+      "codigo": "H-712",
+      "marca": "Ricoh",
+      "modelo": "SP3710SF",
+      "ip": "172.65.30.17",
+      "toner": "3710",
+      "avaliacao": "2025-07-09",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "DTI BACKUP",
+      "codigo": "",
+      "marca": "",
+      "modelo": "",
+      "ip": "",
+      "toner": "",
+      "avaliacao": "",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "EGRC",
+      "codigo": "H-187",
+      "marca": "Samsung",
+      "modelo": "M4070 FR",
+      "ip": "172.16.30.11",
+      "toner": "4070",
+      "avaliacao": "2025-07-09",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "PROVIMENTO 01",
+      "codigo": "H-773",
+      "marca": "Ricoh",
+      "modelo": "SP3710SF",
+      "ip": "172.16.30.15",
+      "toner": "3710",
+      "avaliacao": "2025-07-09",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "CONTROLADORIA",
+      "codigo": "H-906",
+      "marca": "Ricoh",
+      "modelo": "SP3710DN",
+      "ip": "172.16.30.71",
+      "toner": "3710",
+      "avaliacao": "2025-07-09",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "MARKETING",
+      "codigo": "H-104",
+      "marca": "Samsung",
+      "modelo": "M4070 FR",
+      "ip": "172.65.30.19",
+      "toner": "4070",
+      "avaliacao": "2025-07-09",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "DIRET/SECRETARIAS",
+      "codigo": "H-723",
+      "marca": "Brother",
+      "modelo": "NC-9200h",
+      "ip": "172.16.30.12",
+      "toner": "COLORIDAS",
+      "avaliacao": "2025-07-09",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "CDU 01",
+      "codigo": "H-926",
+      "marca": "Samsung",
+      "modelo": "M4070 FR",
+      "ip": "172.65.30.72",
+      "toner": "4070",
+      "avaliacao": "2025-07-09",
+      "obs": ""
+    },
+    {
+      "unidade": "",
+      "setor": "CDU 02",
+      "codigo": "H-887",
+      "marca": "Ricoh",
+      "modelo": "M320F",
+      "ip": "172.65.30.76",
+      "toner": "3710",
+      "avaliacao": "2025-07-09",
+      "obs": ""
+    }
+  ],
+  "estoque": [
+    {
+      "toner": "3510",
+      "qtd": null,
+      "ponto": null
+    },
+    {
+      "toner": "3510-3710",
+      "qtd": null,
+      "ponto": null
+    },
+    {
+      "toner": "3710",
+      "qtd": null,
+      "ponto": null
+    },
+    {
+      "toner": "4020",
+      "qtd": null,
+      "ponto": null
+    },
+    {
+      "toner": "4070",
+      "qtd": null,
+      "ponto": null
+    },
+    {
+      "toner": "4080",
+      "qtd": null,
+      "ponto": null
+    },
+    {
+      "toner": "COLORIDAS",
+      "qtd": null,
+      "ponto": null
+    }
+  ],
+  "reposicoes": []
+}
