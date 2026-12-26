@@ -342,6 +342,18 @@
       "obs": ""
     }
   ],
+  "imagens": {
+    "M320F": "imagens/m320f.jpg",
+    "M4020DN": "imagens/m4020dn.jpg",
+    "M4020ND": "imagens/m4020nd.jpg",
+    "M4070 FR": "imagens/m4070-fr.jpg",
+    "M4080FX": "imagens/m4080fx.jpg",
+    "NC-9200h": "imagens/nc-9200h.jpg",
+    "P311": "imagens/p311.jpg",
+    "SP3500N": "imagens/sp3500n.jpg",
+    "SP3710DN": "imagens/sp3710dn.jpg",
+    "SP3710SF": "imagens/sp3710sf.jpg"
+  },
   "estoque": [
     {
       "toner": "3510",

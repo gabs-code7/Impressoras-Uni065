@@ -113,6 +113,15 @@ body{font-family:"Lato",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 body{background:url("fundo.jpg") center / cover fixed no-repeat}
 body::before{content:"";position:fixed;inset:0;background:color-mix(in srgb,var(--bg) 78%,transparent);z-index:-1}
 header{background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(8px)}
+
+/* ===== LOGO E IMAGEM DA IMPRESSORA ===== */
+.logo.has-img{width:100%;max-width:200px;height:auto;background:transparent;border-radius:0;display:block}
+.logo.has-img img{width:100%;height:auto;display:block}
+.top:has(.logo.has-img){flex-direction:column;align-items:flex-start;gap:12px}
+.pc.hasimg{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:start}
+.pic{background:var(--bg);border-radius:calc(var(--r) * .7);overflow:hidden;aspect-ratio:1/1}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:560px){.pc.hasimg{grid-template-columns:1fr}.pic{max-width:180px}}
 </style>
 </head>
 <body>
@@ -154,7 +163,7 @@ header{background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-fil
 </main>
 
 <script>
-const LOGO="";
+const LOGO="logo.png";
 const FIELDS=["unidade","setor","codigo","marca","modelo","ip","toner","avaliacao","obs"];
 const $=s=>document.querySelector(s);
 const norm=s=>String(s==null?"":s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();
@@ -162,21 +171,24 @@ const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",
 const fmt=d=>d?String(d).split("-").reverse().join("/"):"";
 const svg=p=>'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+p+'</svg>';
 const IC={search:svg('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>'),printer:svg('<path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="9" rx="2"/><path d="M6 14h12v7H6z"/>'),drop:svg('<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/>'),list:svg('<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM9 12h6M9 16h4"/>')};
-let D={impressoras:[],estoque:[],reposicoes:[]},q="",tab="imp";
+let D={impressoras:[],imagens:{},estoque:[],reposicoes:[]},q="",tab="imp";
 
 function flags(i){const r=[];
  if(!i.codigo&&!i.modelo)r.push(["bad","Sem cadastro"]);
  else{if(!i.ip)r.push(["bad","Sem IP"]);if(!i.toner)r.push(["warn","Sem toner"])}
  if(/^169\.254\./.test(i.ip||""))r.push(["bad","IP inválido (169.254)"]);
  return r}
-function pcard(i){const fl=flags(i);
- return'<article class="pc"><div class="ph"><div><h3>'+esc(((i.marca||"")+" "+(i.modelo||"")).trim()||"Modelo não cadastrado")+'</h3><span class="sub">'+esc([i.unidade,i.setor].filter(Boolean).join(" · "))+'</span></div></div>'
+function imgOf(i){return i.imagem||(D.imagens||{})[i.modelo]||""}
+function imgFail(el){el.closest(".pc").classList.remove("hasimg");el.parentNode.remove()}
+function pcard(i){const fl=flags(i),im=imgOf(i),nome=((i.marca||"")+" "+(i.modelo||"")).trim();
+ const info='<div class="ph"><div><h3>'+esc(nome||"Modelo não cadastrado")+'</h3><span class="sub">'+esc([i.unidade,i.setor].filter(Boolean).join(" · "))+'</span></div></div>'
  +'<dl><div><dt>Código</dt><dd class="mono">'+(esc(i.codigo)||"—")+'</dd></div>'
  +'<div><dt>IP</dt><dd class="mono">'+(i.ip?'<a href="http://'+esc(i.ip)+'" target="_blank" rel="noopener">'+esc(i.ip)+'</a>':"—")+'</dd></div>'
  +'<div><dt>Toner</dt><dd>'+(esc(i.toner)||"—")+'</dd></div>'
  +'<div><dt>Última avaliação</dt><dd>'+(fmt(i.avaliacao)||"—")+'</dd></div></dl>'
  +(i.obs?'<p class="sub" style="margin:12px 0 0">'+esc(i.obs)+'</p>':"")
- +(fl.length?'<div class="fl">'+fl.map(x=>'<span class="b '+x[0]+'">'+x[1]+'</span>').join("")+'</div>':"")+'</article>'}
+ +(fl.length?'<div class="fl">'+fl.map(x=>'<span class="b '+x[0]+'">'+x[1]+'</span>').join("")+'</div>':"");
+ return'<article class="pc'+(im?" hasimg":"")+'">'+(im?'<div class="pic"><img src="'+esc(im)+'" alt="'+esc(nome)+'" loading="lazy" onerror="imgFail(this)"></div>':"")+'<div class="pinfo">'+info+'</div></article>'}
 function renderImp(){
  const k=norm(q),box=$("#res");
  if(!k){box.innerHTML='<p class="empty">As informações aparecem aqui depois que você pesquisar.</p>';return}
@@ -198,7 +210,8 @@ function render(){
  ["imp","ton","rep"].forEach(t=>$("#p-"+t).hidden=t!==tab);
  renderImp();renderTon();renderRep()}
 
-$("#logo").innerHTML=LOGO?'<img src="'+LOGO+'" alt="Logo da empresa">':IC.printer;
+(function(){const el=$("#logo");el.innerHTML=IC.printer;if(!LOGO)return;const im=new Image();im.alt="Logo da empresa";
+ im.onload=()=>{el.classList.add("has-img");el.innerHTML="";el.appendChild(im)};im.src=LOGO})();
 $("#sico").innerHTML=IC.search;
 [["imp","search"],["ton","drop"],["rep","list"]].forEach(a=>document.querySelector("[data-tab="+a[0]+"]").insertAdjacentHTML("afterbegin",IC[a[1]]));
 document.querySelector("nav").addEventListener("click",e=>{const b=e.target.closest("[data-tab]");if(!b)return;tab=b.dataset.tab;render();
@@ -206,7 +219,7 @@ document.querySelector("nav").addEventListener("click",e=>{const b=e.target.clos
 $("#q").addEventListener("input",e=>{q=e.target.value;renderImp()});
 render();
 fetch("dados.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
- D={impressoras:d.impressoras||[],estoque:d.estoque||[],reposicoes:d.reposicoes||[]};render()})
+ D={impressoras:d.impressoras||[],imagens:d.imagens||{},estoque:d.estoque||[],reposicoes:d.reposicoes||[]};render()})
  .catch(()=>{$("#res").innerHTML='<p class="empty">Não consegui carregar o arquivo dados.json. Confira se ele está na mesma pasta do index.html e se não falta vírgula ou aspas nele.</p>'});
 </script>
 </body>
